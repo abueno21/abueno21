@@ -1,6 +1,6 @@
 ## About 👋
 
-Hello! My name is Alexa, and I'm a Computer Science student at the University of Illinois Chicago (UIC). I've developed an interest in technology through my coursework, programming projects, and experiences exploring software with real-world problems. 
+Hello! My name is Alexa, and I'm a Computer Science student at the University of Illinois Chicago (UIC). I've developed an interest in technology through my coursework, programming projects, and experiences exploring software and real-world problems. 
 
 During my time at UIC, I've had the opportunity to apply what I've learned outside the classroom. In Summer 2026, I worked as a Research Intern at Discovery Partners Institute, where I used Python and machine learning techniques to analyze environmental data related to water quality. I was also selected as a Break Through Tech AI Fellow, where I've been developing my AI/ML skills through hands-on projects. Currently, I'm working on an AI Studio project that uses machine learning embeddings and job posting data to visualize potential career paths.
 
