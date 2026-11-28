@@ -1,5 +1,6 @@
 ## About 👋
 
+Hello! My name is Alexa, and I'm a Computer Science student at the University of Illinois Chicago (UIC). I've developed an interest in technology through my coursework, programming projects, and experiences exploring software with real-world problems.
 <!--
 **abueno21/abueno21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
