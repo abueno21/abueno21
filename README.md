@@ -6,7 +6,7 @@ During my time at UIC, I've had the opportunity to apply what I've learned outsi
 
 I enjoy working with Python, Java, C++, and JavaScript, and I'm always looking for opportunities to strengthen my programming skills and learn new technologies. My goal is to work in software development and build applications that make everyday services more accessible and efficient, particularly in areas like web development and fintech.
 
-- LinkedIn: Connect with me and follow my professional journey.
+- LinkedIn: https://www.linkedin.com/in/abuen21/
 - Resume: https://drive.google.com/file/d/1ER7tIIoLvjH724xgcMYcKFIbAvQg2Mpd/view?usp=sharing
 <!--
 **abueno21/abueno21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
